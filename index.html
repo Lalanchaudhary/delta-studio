@@ -191,23 +191,18 @@ h1 {
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
 </script>
-<!-- Event snippet for Outbound click conversion page
-In your html page, add the snippet and call gtag_report_conversion when someone clicks on the chosen link or button. -->
+<!-- Google Ads Tracking -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18604803894"></script>
+
 <script>
-function gtag_report_conversion(url) {
-  var callback = function () {
-    if (typeof(url) != 'undefined') {
-      window.location = url;
-    }
-  };
-  gtag('event', 'conversion', {
-      'send_to': 'AW-18604803894/KeY6CP-HwsIdELaOu6dF',
-      'value': 1.0,
-      'currency': 'INR',
-      'event_callback': callback
-  });
-  return false;
+window.dataLayer = window.dataLayer || [];
+
+function gtag() {
+    dataLayer.push(arguments);
 }
+
+gtag('js', new Date());
+gtag('config', 'AW-18604803894');
 </script>
 
 </head>
@@ -241,7 +236,13 @@ function gtag_report_conversion(url) {
       <a class="book-btn"
          href="https://wa.me/918294453390?text=I%20want%20ID%20Here."
          target="_blank"
-         onclick="return gtag_report_conversion(this.href)">
+         onclick="if (typeof gtag === 'function') {
+        gtag('event', 'conversion', {
+            'send_to': 'AW-18604803894/KeY6CP-HwsIdELaOu6dF',
+            'value': 1.0,
+            'currency': 'INR'
+        });
+    }"
          Book Now ↗
       </a>
 
