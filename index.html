@@ -302,6 +302,19 @@
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
 </script>
+<!-- Google Ads Tracking -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18645001738"></script>
+
+<script>
+window.dataLayer = window.dataLayer || [];
+
+function gtag() {
+    dataLayer.push(arguments);
+}
+
+gtag('js', new Date());
+gtag('config', 'AW-18645001738');
+</script>
 </head>
 <body>
 
@@ -319,6 +332,13 @@
           href="https://wa.me/918340741395?text=Hello%20DELTA%20Studio%2C%20I%20want%20a%20ID"
           target="_blank"
           rel="noopener noreferrer"
+          onclick="if (typeof gtag === 'function') {
+        gtag('event', 'conversion', {
+            'send_to': 'AW-18645001738/qhtxCLvni9AdEIrM0LpF',
+            'value': 1.0,
+            'currency': 'INR'
+        });
+    }"
         >WhatsApp Us</a>
       </nav>
     </div>
@@ -339,6 +359,13 @@
             href="https://wa.me/918340741395?text=Hello%20DELTA%20Studio%2C%20I%20want%20a%20ID"
             target="_blank"
             rel="noopener noreferrer"
+            onclick="if (typeof gtag === 'function') {
+        gtag('event', 'conversion', {
+            'send_to': 'AW-18645001738/qhtxCLvni9AdEIrM0LpF',
+            'value': 1.0,
+            'currency': 'INR'
+        });
+    }"
           >Chat on WhatsApp</a>
           <a class="btn btn-outline" href="#services">Explore Services</a>
         </div>
@@ -432,6 +459,13 @@
               href="https://wa.me/918340741395?text=Hello%20DELTA%20Studio%2C%20I%20want%20a%20ID"
               target="_blank"
               rel="noopener noreferrer"
+              onclick="if (typeof gtag === 'function') {
+                gtag('event', 'conversion', {
+                  'send_to': 'AW-18645001738/qhtxCLvni9AdEIrM0LpF',
+                  'value': 1.0,
+                  'currency': 'INR'
+                });
+              }"
             >Message on WhatsApp</a>
             <a class="btn btn-outline" href="mailto:hello@deltastudio.example">Send an Email</a>
           </div>
@@ -476,6 +510,13 @@
     target="_blank"
     rel="noopener noreferrer"
     aria-label="Chat with DELTA Studio on WhatsApp"
+    onclick="if (typeof gtag === 'function') {
+      gtag('event', 'conversion', {
+        'send_to': 'AW-18645001738/qhtxCLvni9AdEIrM0LpF',
+        'value': 1.0,
+        'currency': 'INR'
+      });
+    }"
   >WhatsApp</a>
 
   <!-- Policy Modal -->
